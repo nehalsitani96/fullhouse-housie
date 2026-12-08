@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Themes are switched via `data-theme` on `<html>` (royal/classic/neon) overriding tokens in src/styles.css; components use only semantic tokens so all themes work.
+- All game data is mock (src/lib/housie.ts) until a backend is requested; keep pure helpers there so real logic can replace it.
